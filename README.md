@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="![Uploading thumb-1920-1340473.png…]()
+" width="100%" alt="Profile Banner" />
+</p>
+
 # Hi there, I'm Thanyatorn 👋
 ## Welcome to my GitHub Profile! ✨
 
