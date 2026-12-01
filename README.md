@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="<img width="2064" height="512" alt="image" src="https://github.com/user-attachments/assets/0611780d-dffa-421b-bf5a-e4fd50ada5c4" />
-" width="100%" alt="Profile Banner" />
+  <img src="(https://images5.alphacoders.com/134/thumb-1920-1340473.png)" width="100%" alt="Profile Banner" />
 </p>
 
 # Hi there, I'm Thanyatorn 👋
